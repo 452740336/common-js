@@ -8,6 +8,14 @@
     "biome-config"
   ],
   "homepage": "https://github.com/red-explosion/common-js/tree/main/packages/biome-config",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/red-explosion/common-js.git",
+    "directory": "packages/biome-config"
+  },
+  "bugs": {
+    "url": "https://github.com/red-explosion/common-js/issues"
+  },
   "license": "MIT",
   "author": "ben Sherred <ben@sherred.co.uk>"
 }
